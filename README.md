@@ -1,4 +1,4 @@
- pet-store-1
+ pet-store-1.
 
 ![NUnit](https://img.shields.io/badge/NUnit-3.13-blue) ![RestSharp](https://img.shields.io/badge/RestSharp-latest-green) ![.NET](https://img.shields.io/badge/.NET-8.0-purple) ![Docker](https://img.shields.io/badge/Docker-Compose-blue)
 
